@@ -21,9 +21,6 @@ lime>=0.2.0.1
 scikit-posthocs>=0.9.0
 joblib>=1.3.0
 
-# Deep Learning
-torch>=2.0.0
-
 # Utilidades y datos
 requests>=2.28.0
 gdown>=5.0.0
@@ -34,15 +31,14 @@ jupyterlab>=4.0.0
 nbconvert>=7.0.0
 ipykernel>=6.25.0
 
-# Opcional: bridge Python <-> R y conexión MySQL (por variables de entorno en NB 06)
+# Opcional: bridge Python <-> R
 # rpy2>=3.5.0
-# mysql-connector-python>=8.0.30
 
 # ==============================================================================
 # Dependencias de R (R 4.4+) requeridas para ejecución completa:
 #   - NB 01 (kernel nativo R / IRkernel):
 #       IRkernel, car, ggplot2, haven, lmtest, MASS, readr
-#   - NB 08, 10, 11, 12 (vía rpy2 o bridge Rscript):
+#   - NB 07, 09, 10, 11 (vía rpy2 o bridge Rscript):
 #       class, e1071, nnet, rpart, rpart.plot, FNN, randomForest, pROC,
 #       xgboost, cluster, mclust
 # Instalación rápida en R:
