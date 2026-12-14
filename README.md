@@ -11,7 +11,7 @@
 
 </div>
 
-Colección integral de **14 notebooks ejecutados de principio a fin** (con todas sus gráficas, tablas métricas y salidas renderizadas) desarrollados durante la licenciatura en **Actuaría** en la **Facultad de Ciencias, UNAM** (*Fabián Alexis Bernabé Cruz — Promedio 9.50 / 10.0, Mención Honorífica*).
+Colección de **14 notebooks** desarrollados durante la licenciatura en **Actuaría** en la **Facultad de Ciencias, UNAM**.
 
 Abarca proyectos aplicados en **Riesgo Crediticio e IA Explicable (XAI)**, **Machine Learning y Ensambles Sensibles a Costos**, **Modelos Lineales Generalizados (GLM)**, **Aprendizaje No Supervisado y SVD**, **Finanzas Cuantitativas**, **Simulación Estocástica**, **Análisis Numérico** y **Algoritmos**. Todos los conjuntos de datos y recursos gráficos están respaldados localmente en `data/` y `assets/` para garantizar **100% reproducibilidad sin dependencias externas rotas**.
 
