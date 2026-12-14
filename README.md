@@ -108,5 +108,3 @@ jupyter lab
 ```
 
 ---
-
-*Desarrollado por **Fabián Alexis Bernabé Cruz** — Actuaría, Facultad de Ciencias, UNAM.*
